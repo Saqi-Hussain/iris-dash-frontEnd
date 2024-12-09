@@ -1,5 +1,7 @@
 import animate from "tailwindcss-animate"
+import { createRequire } from 'module';
 
+const require = createRequire(import.meta.url);
 /** @type {import('tailwindcss').Config} */
 export const darkMode = ["class"]
 export const safelist = ["dark"]
